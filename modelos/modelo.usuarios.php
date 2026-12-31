@@ -29,7 +29,7 @@ class UsuariosModelo{
 	}
 	public function login($e){
 		try	{
-			$sql="SELECT * FROM ccs.usuarios where usuario=:usuario and password=password(:password);";/*consulta*/
+			$sql="SELECT * FROM usuarios where usuario=:usuario and password=password(:password);";/*consulta*/
 			$array = array("usuario"=>$e->usuario,"password"=>$e->password );
 			$res = $this->con->consultarDatos($sql,$array); /*ejecucion*/
 			return $res; /*devolucion de datos*/
