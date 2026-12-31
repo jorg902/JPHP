@@ -1,0 +1,17 @@
+html{
+  margin: 0 auto;
+  height: 100vh;
+  width:100%;
+}
+
+body{
+  background-color: #cecece;
+  color: #000;
+  font-family: sans serif;
+}
+
+.ccs-container{
+    width:90%;
+    margin: 0 auto;
+    background-color:red;
+}

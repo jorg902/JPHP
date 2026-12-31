@@ -1,0 +1,20 @@
+Error MySQL, date:2026-11-18 16:38:54
+	SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+	SQL: SELECT * from ccs.personal where per_id=:per_id
+	Params: 3231
+	
+Error MySQL, date:2026-11-18 16:40:48
+	SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+	SQL: SELECT * from ccs.personal where per_id=:per_id
+	Params: {"per_ids":3231}
+	
+Error MySQL, date:2026-11-18 16:44:24
+	SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+	SQL: SELECT * from ccs.personal where per_id=:per_id
+	Params: {"per_ids":3231}
+	
+Error MySQL, date:2026-11-18 17:11:19
+	SQLSTATE[42S02]: Base table or view not found: 1146 Table 'compaq_ccs.datos_empleado' doesn't exist
+	SQL: UPDATE compaq_ccs.datos_empleado SET estado_nacimiento=:estado_nacimiento where id=:id;
+	Params: {"estado_nacimiento":"Mexico","id":28}
+	
