@@ -7,9 +7,8 @@ if (session_status() === PHP_SESSION_NONE){
 
 $http_origin = isset($_SERVER['HTTP_ORIGIN']) ? $_SERVER['HTTP_ORIGIN'] : 'http://'.$_SERVER['HTTP_HOST'];
 $http_permitidos = array(
-  "http://localhost:5173",
-  "http://10.160.36.204",
-  "http://10.160.36.100"
+  "url1",
+  "url2"
 );
 
 //validar si tiene acceso la péticion desde:
