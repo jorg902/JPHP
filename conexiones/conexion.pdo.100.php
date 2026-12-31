@@ -4,10 +4,10 @@
 mysqli_report(MYSQLI_REPORT_ERROR | MYSQLI_REPORT_STRICT);
 
 class ConexionMySQL{
-	private $servername = SERVIDOR_100;
-	private $username = USER_100;
-	private $password = PASS_100;
-	private $dbname = TABLA_100;
+	private $servername = SERVIDOR1;
+	private $username = USER1;
+	private $password = PASS1;
+	private $dbname = TABLA1;
 	private $pdo;
 
 	public function __construct(){
