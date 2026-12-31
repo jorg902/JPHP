@@ -27,18 +27,18 @@
 define("RUTA","http://".$_SERVER['SERVER_NAME']."/JPHP/");
 
 /* CONEXION A BASE 125 */
-define("SERVIDOR_100", "10.160.36.100");
-define("USER_100", "root");
-define("PASS_100", "ccsMothra300");
-define("TABLA_100", "ccs");
-define("PUERTO_100", 3306);
+define("SERVIDOR1", "localhost1");
+define("USER1", "test");
+define("PASS1", 'Pass');
+define("TABLA1", "NombreBase");
+define("PUERTO1", 0);
 
 /* CONEXION A BASE LOCAL */
-define("SERVIDOR", "10.160.36.204");
-define("USER", "test");
-define("PASS", '$Password420');
-define("TABLA", "compaq_ccs");
-define("PUERTO", 3306);
+define("SERVIDOR2", "localhost2");
+define("USER2", "test");
+define("PASS2", 'Pass');
+define("TABLA2", "NombreBase");
+define("PUERTO2", 0);
 
 
 ?>
